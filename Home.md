@@ -18,7 +18,15 @@ FHIR support for FR workflows is documented as part of IHE's [mCSD Profile](http
 4. From the Project directory ,Run                   
      `yarn`                 
      `yarn docker:build`                 
-     ` yarn docker:instant init -t docker core facility`
+     ` yarn docker:instant init -t docker core facility lab`
+
+ this will start the following services
+
+| Instance          | url                              | Login Credentials              |
+| -----------       | -----------                      |-----------                     |
+| OpenELIS (Lab)    | https://localhost:8443           | admin : adminADMIN!            |
+| GOFR (Facility)   | http://localhost:4000            | root@gofr.org  : gofr          |
+| OpenHIM (IoL)     | http://localhost.org:9000        | root@openhim.org : instant101  |
   
 
 
