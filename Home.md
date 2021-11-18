@@ -41,8 +41,6 @@ FHIR support for FR workflows is documented as part of IHE's [mCSD Profile](http
 
 ![openelis](https://user-images.githubusercontent.com/29783151/142486699-ee25987d-bb0c-41bc-9d60-d25fcbf16d4a.png)
   
-
-
 #### Remote Test enviroment
 
 | Instance          | url                                  | Login Credentials              |
