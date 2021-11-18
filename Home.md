@@ -7,9 +7,15 @@ FHIR support for FR workflows is documented as part of IHE's [mCSD Profile](http
 <img width="668" alt="mCSD" src="https://user-images.githubusercontent.com/29783151/142468741-29ae3692-addb-411f-ba79-253fedf2336b.png">
 
 #### Setting Up Facility Registry WorkFlows Between OpenELIS and GOFR with Instant OpenHIE 
-1. Set up Local enviroment for Instant OpenHIE  see [Getting started ](https://openhie.github.io/instant/docs/introduction/getting-started) 
+1.  Install [Docker](https://docs.docker.com/get-docker/), [Docker Compose](https://docs.docker.com/compose/install/).  see more[Getting started with Instant OpenHIE](https://openhie.github.io/instant/docs/introduction/getting-started) 
 
-2. From the Project directory ,Run                   
+2. Clone the repository (WIP)    
+   `git clone https://github.com/I-TECH-UW/instant-laboratory.git -b LAB_FACILITY`
+
+3. Configure the periodic interval for OpenELIS to fetch facilities from GOFR               
+   ie set the [schedule.fixedRate](https://github.com/I-TECH-UW/instant-laboratory/blob/LAB_FACILITY/lab/docker/importer/volume/properties/common.properties#L25) in terms of milliseconds
+
+4. From the Project directory ,Run                   
      `yarn`                 
      `yarn docker:build`                 
      ` yarn docker:instant init -t docker core facility`
