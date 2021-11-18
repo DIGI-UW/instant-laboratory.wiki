@@ -9,14 +9,14 @@ FHIR support for FR workflows is documented as part of IHE's [mCSD Profile](http
 
 #### Test Servers
 * core package
-openhim: http://testapi.openelisci.org:9000/#!/login  root@openhim.org:instant101
-hapi-fhir : http://testapi.openelisci.org:3447/
+    openhim: http://testapi.openelisci.org:9000/#!/login   root@openhim.org : instant101
+    hapi-fhir : http://testapi.openelisci.org:3447/
 
 * Facility
-http://testapi.openelisci.org:4000  root@gofr.org : gofr
+     http://testapi.openelisci.org:4000  root@gofr.org  : gofr
 
 * Lab
-https://testapi.openelisci.org:8445  admin:adminADMIN!
+   https://testapi.openelisci.org:8445  admin : adminADMIN!
 
 
 #### Setting Up Facility Registry WorkFlows Between OpenELIS and GOFR with Instant OpenHIE 
