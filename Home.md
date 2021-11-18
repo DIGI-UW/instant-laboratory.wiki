@@ -14,7 +14,7 @@ FHIR support for FR workflows is documented as part of IHE's [mCSD Profile](http
          git clone https://github.com/I-TECH-UW/instant-laboratory.git -b LAB_FACILITY
 
 3. Configure the periodic interval for OpenELIS to fetch facilities from GOFR               
-   ie set the [schedule.fixedRate](https://github.com/I-TECH-UW/instant-laboratory/blob/LAB_FACILITY/lab/docker/importer/volume/properties/common.properties#L25) in terms of milliseconds
+   ie set the [schedule.fixedRate](https://github.com/I-TECH-UW/instant-laboratory/blob/LAB_FACILITY/lab/docker/importer/volume/properties/common.properties#L25) in milliseconds
 
 4. From the Project directory ,Run 
                   
