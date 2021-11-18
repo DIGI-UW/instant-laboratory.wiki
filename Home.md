@@ -6,14 +6,23 @@ FHIR support for FR workflows is documented as part of IHE's [mCSD Profile](http
 
 <img width="668" alt="mCSD" src="https://user-images.githubusercontent.com/29783151/142468741-29ae3692-addb-411f-ba79-253fedf2336b.png">
 
+#### Setting Up Facility Registry WorkFlows Between OpenELIS and GOFR with Instant OpenHIE 
+1. Set up Local enviroment for Instant OpenHIE  see [Getting started ](https://openhie.github.io/instant/docs/introduction/getting-started) 
 
-#### Test Servers
+2. From the Project directory ,Run                   
+     `yarn`                 
+     `yarn docker:build`                 
+     ` yarn docker:instant init -t docker core facility`
+  
+
+
+#### Remote Test enviroment
 
 | Instance          | url                                  | Login Credentials              |
 | -----------       | -----------                          |-----------                     |
-| OpenElis (Lab)    | https://testapi.openelisci.org:8445  | admin : adminADMIN!            |
+| OpenELIS (Lab)    | https://testapi.openelisci.org:8445  | admin : adminADMIN!            |
 | GOFR (Facility)   | http://testapi.openelisci.org:4000   | root@gofr.org  : gofr          |
 | OpenHIM (IoL)     | http://testapi.openelisci.org:9000   | root@openhim.org : instant101  |
 
-#### Setting Up Facility Registry WorkFlows Between OpenELIS and GOFR with Instant OpenHIE 
+
 
