@@ -35,10 +35,11 @@
 | facilityregistry.userName       | root@gofr.org                             | 
 | facilityregistry.password       | gofr                                      | 
 
-    ![image](https://user-images.githubusercontent.com/29783151/145594341-2c7ba425-0828-455d-b885-7a119745340a.png)
+ ![image](https://user-images.githubusercontent.com/29783151/145594341-2c7ba425-0828-455d-b885-7a119745340a.png)
 
- NOTE : In order to poll facilities loaded from a remote source in GOFR , change the Global property `facilityregistry.serverUrl`  to  `http://openhim-core:5001/facility/datasource_partition ` see [more](https://github.com/I-TECH-UW/instant-laboratory/wiki#working-with-gofr- 
- partitions) working with GOFR partitions
+  NOTE : In order to poll facilities loaded from a remote source in GOFR , change the Global property `facilityregistry.serverUrl`  to  
+  `http://openhim-core:5001/facility/datasource_partition `  
+  see [more](https://github.com/I-TECH-UW/instant-laboratory/wiki#working-with-gofr-partitions) working with GOFR partitions
     
    
 
@@ -49,5 +50,11 @@
 
 ![openhim](https://user-images.githubusercontent.com/29783151/142486509-8a837bbf-1c55-4612-b0b0-0c4c13810829.png)
 
-7 Then the added facility can be accesed with in OpenMRS
+7 Then the added facility can be accesed with in OpenMRS tagged `mCSD_Location` or `mCSD_Organization`
+
+![image](https://user-images.githubusercontent.com/29783151/145598280-c1b730ff-4ca4-4396-9d2f-affe3a054742.png)
+
+
+
+
 
