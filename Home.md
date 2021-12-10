@@ -42,7 +42,8 @@ ie
 * By default Facilities added via the GUI are added to the **DEFAULT** partition .
  ie to query or create Facilities added via the GUI ,use the default Partition ie  `http://localhost:4000/fhir/DEFAULT/Location`
 
-* When a new Datasource is Created , GOFR creates a new partion with a name corresponding to the Data Source Name. The Datasource id (Random UUID) is appended to to the Datasource Name to create the Partition name. ie for the Datsource named **openmrs** , a partiiton named eg `openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e` will be created. For now ,you can know the partion name created from the Logs.
+* When a new Datasource is Created , GOFR creates a new partion with a name corresponding to the Data Source Name. The Datasource id (Random UUID) is appended to to the Datasource Name to create the Partition name. ie for the Datsource named **openmrs** , a partiiton named
+ eg `openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e` will be created. For now ,you can know the partion name created from the Logs.
 
 * To query facilities Loaded from a datsource , use the specific datasource Partion ie `http://localhost:4000/fhir/PARTITION_NAME/Location` eg `http://localhost:4000/fhir/openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e/Location`
     
