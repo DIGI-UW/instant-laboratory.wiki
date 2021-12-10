@@ -14,6 +14,14 @@ The Global Open Facility Registry ([GOFR](https://github.com/intrahealth/gofr)) 
 * clone the the instant repository
 
       git clone https://github.com/I-TECH-UW/instant-laboratory.git -b LAB_FACILITY
+* Run the following from the project root directory 
+
+      yarn     
+      yarn docker:build    
+      yarn docker:instant init -t docker facility 
+
+* Acces GOFR at `http://localhost:4000 ` and you can login with `root@gofr.org : gofr   `
+
 ### Remote Test Instances
 
 | Instance          | url                                  | Login Credentials              |
