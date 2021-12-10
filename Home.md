@@ -57,4 +57,4 @@ ie
 | GOFR (Facility)   | http://35.83.181.154:4000/           | root@gofr.org  : gofr          |
 | OpenHIM (IoL)     | http://35.83.181.154:9000/           | root@openhim.org : instant101  |
 | OpenMRS (emr)     | http://35.83.181.154:8090/openmrs/   | admin : Admin123               |
-| HapiFHir(shr)     |http://35.83.181.154:3447/            |                                 |
+| HAPI-FHIR(shr)     |http://35.83.181.154:3447/            |                                 |
