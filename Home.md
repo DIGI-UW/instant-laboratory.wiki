@@ -44,7 +44,7 @@ ie
 
 * When a new Datasource is Created , GOFR creates a new partion with a name corresponding to the Data Source Name. The Datasource id (Random UUID) is appended to to the Datasource Name to create the Partition name. ie for the Datsource named **openmrs** , a partiiton named eg `openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e` will be created. For now you can know the partion name created from the Logs.
 
-to query facilities Loaded from a datsource , use the endpoint `http://localhost:4000/fhir/PARTITION_NAME/` eg `http://localhost:4000/fhir/openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e/`
+* To query facilities Loaded from a datsource , use the endpoint `http://localhost:4000/fhir/PARTITION_NAME/` eg `http://localhost:4000/fhir/openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e/`
     
 
 
