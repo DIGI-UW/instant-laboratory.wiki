@@ -40,11 +40,11 @@ ie
 * By default , GOFR is set to work with [HAPI-FHIR Partitions](https://hapifhir.io/hapi-fhir/docs/server_jpa_partitioning/partitioning.html#:~:text=HAPI%20FHIR%205.0.,a%20set%20of%20resources%20together.) and by default the **DEFAULT** Partition is created in the HAPI-FHIR server 
 
 * By default Facilities added via the GUI are added to the **DEFAULT** partition .
- ie to query or create Facilities added via the GUI ,use the endpoint `http://localhost:4000/fhir/DEFAULT/`
+ ie to query or create Facilities added via the GUI ,use the default Partition ie  `http://localhost:4000/fhir/DEFAULT/Location`
 
 * When a new Datasource is Created , GOFR creates a new partion with a name corresponding to the Data Source Name. The Datasource id (Random UUID) is appended to to the Datasource Name to create the Partition name. ie for the Datsource named **openmrs** , a partiiton named eg `openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e` will be created. For now you can know the partion name created from the Logs.
 
-* To query facilities Loaded from a datsource , use the endpoint `http://localhost:4000/fhir/PARTITION_NAME/` eg `http://localhost:4000/fhir/openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e/`
+* To query facilities Loaded from a datsource , use the datasource Paryion ie `http://localhost:4000/fhir/PARTITION_NAME/Location` eg `http://localhost:4000/fhir/openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e/Location`
     
 
 
