@@ -37,8 +37,8 @@
 
  ![image](https://user-images.githubusercontent.com/29783151/145594341-2c7ba425-0828-455d-b885-7a119745340a.png)
 
-  NOTE : In order to poll facilities loaded from a remote source in GOFR , change the Global property `facilityregistry.serverUrl`  to  
-  `http://openhim-core:5001/facility/datasource_partition `  
+  NOTE : In order to poll facilities loaded from a remote source in GOFR ,
+   change the Global property `facilityregistry.serverUrl`  to   `http://openhim-core:5001/facility/datasource_partition `  
   see [more](https://github.com/I-TECH-UW/instant-laboratory/wiki#working-with-gofr-partitions) working with GOFR partitions
     
    
