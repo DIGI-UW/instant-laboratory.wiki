@@ -1,12 +1,12 @@
 ## Facility Registry Worklow 
-#### Background
+### Background
 A Facility Registry (FR) is a vital component of a Health Information Exchange that stores, manages, and distributes information on a Master Facility List (MFL). Systems and services connected to an HIE can require the services of a FR for referrals, care transfer, continuum of care, logistics, laboratory ordering and resulting, and many other key workflow
 
 FHIR support for FR workflows is documented as part of IHE's [mCSD Profile](https://wiki.ihe.net/index.php/Mobile_Care_Services_Discovery_(mCSD))  and [Implementation Guide](https://ihe.github.io/ITI.mCSD/index.html). The mCSD Profile specifies the interactions between Care Service Suppliers and Consumers for finding care services, updating the available care services, and maintaining a MFL. The key resources required for the mCSD use cases and workflows include Location, Organization, Practitioner, PractitionerRole, and HealthService:
 
 <img width="668" alt="mCSD" src="https://user-images.githubusercontent.com/29783151/142468741-29ae3692-addb-411f-ba79-253fedf2336b.png">
 
-#### Setting Up Facility Registry WorkFlows Between OpenELIS and GOFR with Instant OpenHIE 
+### Setting Up Facility Registry WorkFlows Between OpenELIS and GOFR with Instant OpenHIE 
 1.  Install [Docker](https://docs.docker.com/get-docker/), [Docker Compose](https://docs.docker.com/compose/install/).  see more [Getting started with Instant OpenHIE](https://openhie.github.io/instant/docs/introduction/getting-started) 
 
 2. Clone the repository (WIP)    
@@ -40,8 +40,11 @@ FHIR support for FR workflows is documented as part of IHE's [mCSD Profile](http
 7 Then the added facility can be accesed with in OpenELIS
 
 ![openelis](https://user-images.githubusercontent.com/29783151/142486699-ee25987d-bb0c-41bc-9d60-d25fcbf16d4a.png)
+
+
+### Setting Up Facility Registry WorkFlows Between OpenELIS and GOFR with Instant OpenHIE 
   
-#### Remote Test enviroment
+### Remote Test enviroment
 
 | Instance          | url                                  | Login Credentials              |
 | -----------       | -----------                          |-----------                     |
