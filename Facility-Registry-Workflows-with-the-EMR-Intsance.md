@@ -52,7 +52,8 @@
 
 7 Then the added facility can be accesed with in OpenMRS tagged `mCSD_Location` or `mCSD_Organization`
 
-![image](https://user-images.githubusercontent.com/29783151/145599691-f7f6a2d5-f0fb-45ac-8796-d811302d192d.png)
+![image](https://user-images.githubusercontent.com/29783151/145599931-526326df-bc1e-4a37-82ff-9b41b5eb678a.png)
+
 
 
 
