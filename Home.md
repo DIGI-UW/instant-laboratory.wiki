@@ -6,8 +6,8 @@ FHIR support for FR workflows is documented as part of IHE's [mCSD Profile](http
 
 <img width="668" alt="mCSD" src="https://user-images.githubusercontent.com/29783151/142468741-29ae3692-addb-411f-ba79-253fedf2336b.png">
 
-### Working with GOFR  
-The Global Open Facility Registry ([GOFR](https://github.com/intrahealth/gofr)) is the reference OpenHIE Implementation of a [Facility Registry](https://wiki.ohie.org/display/SUB/Facility+Registry+Community)
+### Setting Up GOFR with Instant OPenHIE  
+The Global Open Facility Registry ([GOFR](https://github.com/intrahealth/gofr)) is the reference OpenHIE Implementation of a [Facility Registry](https://wiki.ohie.org/display/SUB/Facility+Registry+Community) . see [official docs](https://intrahealth.github.io/gofr/) and some [videos](https://www.facilitymatch.net/documentation) on how to work with GOFR.
 
 ### Remote Test Instances
 
