@@ -22,6 +22,33 @@ The Global Open Facility Registry ([GOFR](https://github.com/intrahealth/gofr)) 
 
 * Acces GOFR at `http://localhost:4000 ` and you can login with `root@gofr.org : gofr   `
 
+#### Making API calls to GOFR 
+GOFR is built on top of [HAPI-FHIR](https://github.com/hapifhir/hapi-fhir-jpaserver-starter) server ,therefore it supports all FHIR operations supported by the HAPI-FHIR server.
+
+* API Authentication with GOFR    
+GOFR uses  Bearer Token Authentication to authenticate API calls.
+you first need to obtain token by making a POST request to `http://localhost:4000/auth/token` with `username` and `password` as POST body. You will receive an access_token that you will use to access GOFR
+ie 
+
+       curl -XPOST -H 'Content-Type: application/json' -d '{"username":"root@gofr.org", "password": "gofr"}' http://localhost:4000/auth/token'
+
+* Then you can make API calls with the above token as the Bearer Authentication Token
+
+        GET : http://localhost:4000/fhir/DEFAULT/Locations
+
+#### Working with GOFR Partitions
+* By default , GOFR is set to work with [HAPI-FHIR Partitions](https://hapifhir.io/hapi-fhir/docs/server_jpa_partitioning/partitioning.html#:~:text=HAPI%20FHIR%205.0.,a%20set%20of%20resources%20together.) and by default the **DEFAULT** Partition is created in the HAPI-FHIR server 
+
+* By default Facilities added via the GUI are added to the **DEFAULT** partition .
+ ie to query or create Facilities added via the GUI ,use the endpoint `http://localhost:4000/fhir/DEFAULT/`
+
+* When a new Datasource is Created , GOFR creates a new partion with a name corresponding to the Data Source Name. The Datasource id (Random UUID) is appended to to the Datasource Name to create the Partition name. ie for the Datsource named **openmrs** , a partiiton named eg `openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e` will be created. For now you can know the partion name created from the Logs.
+
+to query facilities Loaded from a datsource , use the endpoint `http://localhost:4000/fhir/PARTITION_NAME/` eg `http://localhost:4000/fhir/openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e/`
+    
+
+
+
 ### Remote Test Instances
 
 | Instance          | url                                  | Login Credentials              |
