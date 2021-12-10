@@ -27,7 +27,7 @@ GOFR is built on top of [HAPI-FHIR](https://github.com/hapifhir/hapi-fhir-jpaser
 
 * API Authentication with GOFR    
 GOFR uses  Bearer Token Authentication to authenticate API calls.
-you first need to obtain token by making a POST request to `http://localhost:4000/auth/token` with `username` and `password` as POST body. You will receive an access_token that you will use to access GOFR
+you first need to obtain token by making a POST request to `http://localhost:4000/auth/token` with `username` and `password` as POST body. This returns the access_token that you can use to access GOFR
 ie 
 
        curl -XPOST -H 'Content-Type: application/json' -d '{"username":"root@gofr.org", "password": "gofr"}' http://localhost:4000/auth/token'
@@ -42,9 +42,9 @@ ie
 * By default Facilities added via the GUI are added to the **DEFAULT** partition .
  ie to query or create Facilities added via the GUI ,use the default Partition ie  `http://localhost:4000/fhir/DEFAULT/Location`
 
-* When a new Datasource is Created , GOFR creates a new partion with a name corresponding to the Data Source Name. The Datasource id (Random UUID) is appended to to the Datasource Name to create the Partition name. ie for the Datsource named **openmrs** , a partiiton named eg `openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e` will be created. For now you can know the partion name created from the Logs.
+* When a new Datasource is Created , GOFR creates a new partion with a name corresponding to the Data Source Name. The Datasource id (Random UUID) is appended to to the Datasource Name to create the Partition name. ie for the Datsource named **openmrs** , a partiiton named eg `openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e` will be created. For now ,you can know the partion name created from the Logs.
 
-* To query facilities Loaded from a datsource , use the datasource Paryion ie `http://localhost:4000/fhir/PARTITION_NAME/Location` eg `http://localhost:4000/fhir/openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e/Location`
+* To query facilities Loaded from a datsource , use the datasource Partion ie `http://localhost:4000/fhir/PARTITION_NAME/Location` eg `http://localhost:4000/fhir/openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e/Location`
     
 
 
