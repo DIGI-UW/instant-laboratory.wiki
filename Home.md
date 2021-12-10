@@ -6,7 +6,7 @@ FHIR support for FR workflows is documented as part of IHE's [mCSD Profile](http
 
 <img width="668" alt="mCSD" src="https://user-images.githubusercontent.com/29783151/142468741-29ae3692-addb-411f-ba79-253fedf2336b.png">
 
-### Setting Up Facility Registry WorkFlows Between OpenELIS and GOFR with Instant OpenHIE 
+### Setting Up Facility Registry WorkFlows Between OpenELIS and GOFR Through OpenHIM with Instant OpenHIE 
 1.  Install [Docker](https://docs.docker.com/get-docker/), [Docker Compose](https://docs.docker.com/compose/install/).  see more [Getting started with Instant OpenHIE](https://openhie.github.io/instant/docs/introduction/getting-started) 
 
 2. Clone the repository (WIP)    
@@ -42,7 +42,7 @@ FHIR support for FR workflows is documented as part of IHE's [mCSD Profile](http
 ![openelis](https://user-images.githubusercontent.com/29783151/142486699-ee25987d-bb0c-41bc-9d60-d25fcbf16d4a.png)
 
 
-### Setting Up Facility Registry WorkFlows Between OpenELIS and GOFR with Instant OpenHIE 
+### Setting Up Facility Registry WorkFlows Between OpenMRS and GOFR Through OpenHIM with Instant OpenHIE 
   
 ### Remote Test enviroment
 
