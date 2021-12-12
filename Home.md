@@ -11,7 +11,7 @@ The Global Open Facility Registry ([GOFR](https://github.com/intrahealth/gofr)) 
 
 #### Setting Up GOFR with Instant OpenHIE
 * setup the enviroment for Instant ,see [more](https://openhie.github.io/instant/docs/introduction/getting-started)
-* clone the the instant repository
+* clone the instant repository (WIP)
 
       git clone https://github.com/I-TECH-UW/instant-laboratory.git -b LAB_FACILITY
 * Run the following from the project root directory 
