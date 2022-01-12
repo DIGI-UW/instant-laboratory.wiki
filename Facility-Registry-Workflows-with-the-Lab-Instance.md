@@ -20,7 +20,7 @@
 | -----------       | -----------                      |-----------                     |
 | OpenELIS (Lab)    | https://localhost:8443           | admin : adminADMIN!            |
 | GOFR (Facility)   | http://localhost:4000            | root@gofr.org  : gofr          |
-| OpenHIM (IoL)     | http://localhost.org:9000        | root@openhim.org : instant101  |
+| OpenHIM (IoL)     | http://localhost:9000        | root@openhim.org : instant101  |
 
 5. Add facility to GOFR , or you can pull from a remote source
    ![gofr](https://user-images.githubusercontent.com/29783151/142486359-a2b16fb1-4229-4adf-965b-ecbffd64198f.png)
