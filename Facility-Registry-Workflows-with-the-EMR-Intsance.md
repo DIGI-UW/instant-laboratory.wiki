@@ -19,7 +19,7 @@
 
 | Instance          | url                              | Login Credentials              |
 | -----------       | -----------                      |-----------                     |
-| OpenMRS (emr)    | https://localhost:8090            | admin : Admin123               |
+| OpenMRS (emr)    | http://localhost:8090            | admin : Admin123               |
 | GOFR (Facility)   | http://localhost:4000            | root@gofr.org  : gofr          |
 | OpenHIM (IoL)     | http://localhost:9000        | root@openhim.org : instant101  |
 
