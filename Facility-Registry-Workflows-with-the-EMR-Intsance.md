@@ -21,7 +21,7 @@
 | -----------       | -----------                      |-----------                     |
 | OpenMRS (emr)    | https://localhost:8090            | admin : Admin123               |
 | GOFR (Facility)   | http://localhost:4000            | root@gofr.org  : gofr          |
-| OpenHIM (IoL)     | http://localhost.org:9000        | root@openhim.org : instant101  |
+| OpenHIM (IoL)     | http://localhost:9000        | root@openhim.org : instant101  |
 
 5. The module creates A shedulable Task ` Facility Registry Task` which can be stoped or sheduled to run at a given interval
    ![image](https://user-images.githubusercontent.com/29783151/145593817-008f7cd9-d251-4f0d-a054-065a60572ade.png)
