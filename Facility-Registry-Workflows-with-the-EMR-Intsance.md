@@ -4,7 +4,7 @@
 
 2. Clone the repository (WIP)    
 
-         git clone https://github.com/I-TECH-UW/instant-laboratory.git -b LAB_FACILITY
+         git clone https://github.com/I-TECH-UW/instant-laboratory.git -b develop
 
 3. We use the Facility Registry Client [Module](https://github.com/I-TECH-UW/openmrs-module-facilityregistry) to poll facilities from GOFR.
    in case new changes are made to the module ,re-compile the module again and put the omod file under the [modules](https://github.com/I-TECH-UW/instant-laboratory/tree/LAB_FACILITY/emr/docker/importer/volume/modules) folder ,to be loaded by OPenMRS on startup
