@@ -3,7 +3,7 @@
 
 2. Clone the repository (WIP)    
 
-         git clone https://github.com/I-TECH-UW/instant-laboratory.git -b LAB_FACILITY
+         git clone https://github.com/I-TECH-UW/instant-laboratory.git
 
 3. Configure the periodic interval for OpenELIS to fetch facilities from GOFR               
    ie set the [schedule.fixedRate](https://github.com/I-TECH-UW/instant-laboratory/blob/LAB_FACILITY/lab/docker/importer/volume/properties/common.properties#L25) in milliseconds
