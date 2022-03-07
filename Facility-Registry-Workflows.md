@@ -12,7 +12,7 @@ The Global Open Facility Registry ([GOFR](https://github.com/intrahealth/gofr)) 
 * setup the enviroment for Instant ,see [more](https://openhie.github.io/instant/docs/introduction/getting-started)
 * clone the instant repository (WIP)
 
-      git clone https://github.com/I-TECH-UW/instant-laboratory.git -b develop
+      git clone https://github.com/I-TECH-UW/instant-laboratory.git
 * Run the following from the project root directory 
 
       yarn     
