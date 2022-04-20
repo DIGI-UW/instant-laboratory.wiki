@@ -15,11 +15,13 @@ The Global Open Facility Registry ([GOFR](https://github.com/intrahealth/gofr)) 
       git clone https://github.com/I-TECH-UW/instant-laboratory.git
 * Run the following from the project root directory 
 
-      yarn     
-      yarn docker:build    
-      yarn docker:instant init -t docker facility 
+```sh
+yarn    
+yarn docker:build    
+yarn docker:instant init -t docker facility lab emr
+```
 
-* Acces GOFR at `http://localhost:4000 ` and you can login with `root@gofr.org : gofr   `
+* Access GOFR at `http://localhost:4000 ` and you can login with `root@gofr.org : gofr   `
 
 ### Making API calls to GOFR 
 GOFR is built on top of [HAPI-FHIR](https://github.com/hapifhir/hapi-fhir-jpaserver-starter) server ,therefore it supports all FHIR operations supported by the HAPI-FHIR server.
