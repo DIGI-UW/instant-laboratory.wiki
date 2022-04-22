@@ -48,6 +48,7 @@ ie
 
 * To query facilities Loaded from a datsource , use the specific datasource Partion ie `http://localhost:4000/fhir/PARTITION_NAME/Location` eg `http://localhost:4000/fhir/openmrse9b41c35-7c85-46df-aeea-a4e8dbf0364e/Location`
     
+See more details about [GOFR Partitions](https://intrahealth.github.io/gofr/user_guide/partitions/)
 ### Remote Test Instances
 
 | Instance          | url                                  | Login Credentials              |
